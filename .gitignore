@@ -1,0 +1,30 @@
+# Sensitive files
+config.json
+.encryption_key
+
+# Data and logs
+data/
+logs/
+*.db
+*.log
+
+# Image folders
+bsky_genai_pics/
+processed/
+failed/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
